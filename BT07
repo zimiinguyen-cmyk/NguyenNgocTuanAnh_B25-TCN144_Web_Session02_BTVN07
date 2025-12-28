@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Giảng viên</title>
+</head>
+<body>
+<table border="2" cellpadding="10" style="border-collapse:collapse">
+  <tr>
+    <th>Ảnh</th>
+    <th>Tên</th>
+    <th>Môn học</th>
+  </tr>
+  <tr>
+    <td>https://drive.google.com/file/d/14dhOon3l2TtloemtytHmZTIs2FrLmwqQ/view?usp=drive_link</td>
+    <td>Thầy Ngo Văn Quý</td>
+    <td>Lập trình C/C++</td>
+  </tr>
+  <tr>
+    <td>https://drive.google.com/file/d/1blVAGVwdYQQB7B8SS5fYy1GGVLc5Zi1o/view?usp=drive_link</td>
+    <td>Thầy Nguyễn Quốc Hai</td>
+    <td>Lập trình Python</td>
+  </tr>
+  <tr>
+    <td>https://drive.google.com/file/d/14dhOon3l2TtloemtytHmZTIs2FrLmwqQ/view?usp=drive_link</td>
+    <td>Thầy Ngo Văn Quý</td>
+    <td>Lập trình Java</td>
+  </tr>
+  <tr>
+    <td>https://drive.google.com/file/d/1blVAGVwdYQQB7B8SS5fYy1GGVLc5Zi1o/view?usp=drive_link</td>
+    <td>Thầy Nguyễn Quốc Hai</td>
+    <td>Lập trình Web</td>
+  </tr>
+  <tr>
+    <td>https://drive.google.com/file/d/1blVAGVwdYQQB7B8SS5fYy1GGVLc5Zi1o/view?usp=drive_link</td>
+    <td>Thầy Nguyễn Quốc Hai</td>
+    <td>Cơ sở dữ liệu</td>
+  </tr>
+</table>
+</body>
+</html>
